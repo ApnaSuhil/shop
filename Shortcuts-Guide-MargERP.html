@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopManager v8.3.1 — Interactive Shortcut Keys &amp; Tutorial Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 14px; background: #e8f1ee; font-family: "Segoe UI", Tahoma, Arial, sans-serif; color: #0f172a; }
+    .sheet { max-width: 1060px; margin: 0 auto; background: #fff; border: 2px solid #004e5e; border-radius: 8px; overflow: hidden; box-shadow: 0 8px 28px rgba(0,54,66,.12); }
+    .hdr { background: linear-gradient(135deg, #004e5e, #0b5563); color: #ffeb3b; padding: 14px 18px; border-bottom: 3px solid #ffeb3b; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .hdr h1 { margin: 0; font-size: 20px; }
+    .hdr p { margin: 3px 0 0; font-size: 12px; color: #e6fffb; }
+    .btn { border: none; border-radius: 6px; padding: 7px 13px; font-weight: 700; font-size: 12px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px; }
+    .btn-ylw { background: #ffeb3b; color: #003642; }
+    .btn-wht { background: #fff; color: #004e5e; }
+    .body { padding: 14px 16px; }
+    .tester { background: #0f172a; color: #e2e8f0; border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; border: 2px solid #0b5563; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .tester-key { font-family: Consolas, monospace; font-size: 16px; font-weight: 900; background: #fde047; color: #0f172a; padding: 5px 12px; border-radius: 6px; min-width: 120px; text-align: center; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+    .controls input { flex: 1; min-width: 210px; padding: 8px 11px; border: 1.5px solid #0b5563; border-radius: 6px; font-size: 13px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip { background: #eef6f4; border: 1px solid #8eb1aa; color: #003642; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .chip.active { background: #004e5e; color: #ffeb3b; border-color: #004e5e; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-bottom: 14px; }
+    th, td { border: 1px solid #94b2ab; padding: 6px 8px; text-align: left; vertical-align: top; }
+    th { background: #004e5e; color: #fff; font-size: 11.5px; text-transform: uppercase; letter-spacing: .3px; }
+    tr:nth-child(even) td { background: #f4faf8; }
+    kbd { background: #fff59d; border: 1px solid #003642; color: #000; padding: 1px 6px; font-family: Consolas, monospace; font-weight: 700; font-size: 11.5px; border-radius: 3px; white-space: nowrap; }
+    .cat-tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: #dbeafe; color: #1e3a8a; }
+    h2 { background: #0b5563; color: #fff; font-size: 13px; margin: 14px 0 8px; padding: 6px 10px; border-radius: 5px; text-transform: uppercase; letter-spacing: .3px; }
+    .tut-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px; }
+    .tut-card { border: 1.5px solid #0b5563; border-radius: 7px; padding: 11px 12px; background: #f8fcfb; }
+    .tut-card h3 { margin: 0 0 6px; font-size: 14px; color: #004e5e; }
+    .tut-row { font-size: 12px; margin-bottom: 5px; line-height: 1.45; }
+    .tut-row strong { color: #0b5563; }
+    .note { margin-top: 12px; padding: 9px 12px; background: #fffde7; border: 1.5px solid #ca8a04; border-radius: 6px; font-size: 12px; line-height: 1.5; }
+    .ftr { text-align: center; font-size: 11px; color: #475569; padding: 10px; border-top: 1px dashed #64748b; background: #f8fafc; }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .sheet { border: 1px solid #000; box-shadow: none; max-width: 100%; }
+      .no-print { display: none !important; }
+      @page { size: A4; margin: 8mm; }
+    }
+  </style>
+</head>
+<body>
+<div class="sheet">
+  <div class="hdr">
+    <div>
+      <h1>⌨ ShopManager v8.3.1 — Shortcut Keys &amp; Step-by-Step Tutorials</h1>
+      <p>PC Keyboard Shortcuts + Without Shortcut (Mouse / Mobile / Tablet Touch Guide) — Ek hi page par sab seekhein!</p>
+    </div>
+    <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn btn-wht" href="./index.html">← Back to App</a>
+      <button type="button" class="btn btn-ylw" onclick="window.print()">🖨 Print A4 Sheet</button>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="tester no-print">
+      <div>
+        <div style="font-weight:700;color:#fde047;font-size:13px;">🎯 Live Key Press Tester (PC Keyboard Par Koi Bhi Key Dabayein)</div>
+        <div style="font-size:12px;color:#cbd5e1;" id="testerDesc">Jaise hi aap <b>F2</b>, <b>Alt+K</b>, <b>Alt+N</b>, <b>Ctrl+S</b> dabayenge — yahan uska exact kaam turant dikhega!</div>
+      </div>
+      <div class="tester-key" id="testerKey">Press Key</div>
+    </div>
+
+    <div class="controls no-print">
+      <input type="text" id="scSearch" placeholder="Shortcut ya kaam search karein (jaise: sale, license, udhaar, csc, print)..." oninput="renderShortcuts()">
+      <div class="chips" id="scChips">
+        <button class="chip active" data-c="ALL" onclick="setCat('ALL')">All</button>
+        <button class="chip" data-c="FN" onclick="setCat('FN')">Function Keys</button>
+        <button class="chip" data-c="ALT" onclick="setCat('ALT')">Alt Keys</button>
+        <button class="chip" data-c="CTRL" onclick="setCat('CTRL')">Ctrl Keys</button>
+        <button class="chip" data-c="GRID" onclick="setCat('GRID')">Billing Grid</button>
+        <button class="chip" data-c="LIC" onclick="setCat('LIC')">License &amp; App</button>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:20%;">Shortcut Key</th>
+            <th style="width:14%;">Category</th>
+            <th style="width:33%;">PC Shortcut Se Kya Hota Hai</th>
+            <th style="width:33%;">Bina Shortcut (Mouse / Mobile / Tablet)</th>
+          </tr>
+        </thead>
+        <tbody id="scBody"></tbody>
+      </table>
+    </div>
+
+    <h2>🎓 5 Quick Tutorials — Shortcut vs Mouse/Touch</h2>
+    <div class="tut-grid">
+      <div class="tut-card">
+        <h3>1. Fast Sale Bill Banana &amp; Print</h3>
+        <div class="tut-row"><strong>⌨ PC Shortcut:</strong> <kbd>F2</kbd> ya <kbd>Alt+N</kbd> → item search + <kbd>Enter</kbd> → qty/rate edit → <kbd>End</kbd> (payment) → <kbd>F10</kbd> ya <kbd>Ctrl+S</kbd> save &amp; print!</div>
+        <div class="tut-row"><strong>👆 Without Shortcut:</strong> Bottom bar / top menu me <b>Sale</b> click → search ya camera scan → <b>Save Bill &amp; Print/PDF</b> tap karein.</div>
+      </div>
+      <div class="tut-card">
+        <h3>2. Naya Product &amp; Stock IN</h3>
+        <div class="tut-row"><strong>⌨ PC Shortcut:</strong> Naye item ke liye <kbd>F3</kbd>; purchase/stock add ke liye <kbd>Alt+P</kbd> → barcode scan/Auto Code → save. Stock List ke liye <kbd>Alt+I</kbd>.</div>
+        <div class="tut-row"><strong>👆 Without Shortcut:</strong> Mobile me <b>More → New Item / Stock IN</b> ya desktop top menu <b>Masters → New Item</b> / <b>Transactions → Stock IN</b> click karein.</div>
+      </div>
+      <div class="tut-card">
+        <h3>3. Udhaar, UPI QR &amp; Day-Close</h3>
+        <div class="tut-row"><strong>⌨ PC Shortcut:</strong> QR payment lene ke liye <kbd>F4</kbd>, Online Log <kbd>Shift+F4</kbd>, Customer Udhaar <kbd>F6</kbd>/<kbd>Alt+L</kbd>, Kharcha <kbd>Alt+E</kbd>, Galla Tally <kbd>F10</kbd>.</div>
+        <div class="tut-row"><strong>👆 Without Shortcut:</strong> Topbar par <b>Pay/QR</b> button ya <b>More → Udhaar / Kharcha / Payments</b> menu se open karein.</div>
+      </div>
+      <div class="tut-card">
+        <h3>4. CSC Forms &amp; Service Repair</h3>
+        <div class="tut-row"><strong>⌨ PC Shortcut:</strong> CSC / Jansewa ke liye <kbd>F7</kbd> ya <kbd>Alt+C</kbd>; Mobile/PC Service job ke liye <kbd>F8</kbd>; Universal Search (IMEI/Bill/Job) <kbd>Alt+S</kbd>.</div>
+        <div class="tut-row"><strong>👆 Without Shortcut:</strong> Topbar <b>CSC</b> button ya mobile bottom bar <b>CSC</b> tap karein; repair ke liye <b>More → Service</b>.</div>
+      </div>
+      <div class="tut-card">
+        <h3>5. License Activate, Free Staff &amp; Backup</h3>
+        <div class="tut-row"><strong>⌨ PC Shortcut:</strong> Shopkeeper/Admin <kbd>Alt+K</kbd> ya <kbd>Shift+F12</kbd> se License &amp; Product Details khol sakte hain. Admin Panel ke liye <kbd>Shift+F11</kbd>.</div>
+        <div class="tut-row"><strong>👆 Without Shortcut:</strong> Pehle login popup me <b>Start Free Trial</b> ya <b>20-letter Key</b> daalein; baad me topbar pill ya <b>Shop Panel → 🔑 License &amp; Plan</b> se Product Key, Installation No., Auto Renew &amp; Unlimited Free Staff manage karein.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      <strong>Software License Quick Note (v8.3.1 Simple):</strong> Fresh setup par Shopkeeper login karte hi bina close button wala lock pop-up khulta hai — <strong>Option 1: Free Trial</strong> chalu karein ya <strong>Option 2: Already have a key? (XXXXX-XXXXX-XXXXX-XXXXX)</strong> daal kar activate karein. Active Shopkeeper apne sabhi employees (<code>STAFF</code>) ko <strong>Unlimited FREE logins</strong> de sakta hai. <strong>Android / Desktop Install:</strong> Browser menu se <em>Install ShopManager</em> click karke fast standalone app ki tarah use karein!
+    </div>
+  </div>
+  <div class="ftr">ShopManager by Apnasuhil v8.3.1 — Developed by Suhil Kumar (ApnaSuhil Digital Point)</div>
+</div>
+
+<script>
+const SHORTCUTS = [
+  { key: 'F1', norm: 'f1', cat: 'FN', catLbl: 'Function', action: 'In-app Shortcuts Guide popup kholein', touch: 'Utilities → Keyboard Shortcuts Guide / Bottom strip F1' },
+  { key: 'F2', norm: 'f2', cat: 'FN', catLbl: 'Function', action: 'New Sale Bill / Item Search focus', touch: 'Home / Bottom Nav → Sale' },
+  { key: 'F3', norm: 'f3', cat: 'FN', catLbl: 'Function', action: 'Naya Item Master banayein', touch: 'More → New Item (ya Masters → New Item)' },
+  { key: 'F4', norm: 'f4', cat: 'FN', catLbl: 'Function', action: 'UPI QR Pay / Receive Payment', touch: 'Topbar → 📲 Pay/QR' },
+  { key: 'Shift+F4', norm: 'shift+f4', cat: 'FN', catLbl: 'Function', action: 'Online Payments Log (PhonePe/GPay/Paytm)', touch: 'More → Payments/QR' },
+  { key: 'F5', norm: 'f5', cat: 'FN', catLbl: 'Function', action: 'Sale History & Modify Old Bills', touch: 'More → History' },
+  { key: 'F6', norm: 'f6', cat: 'FN', catLbl: 'Function', action: 'Customer Udhaar Ledger / Accounts', touch: 'More → Udhaar' },
+  { key: 'F7', norm: 'f7', cat: 'FN', catLbl: 'Function', action: 'CSC / Sahaj Jansewa / Online Form module', touch: 'Topbar / Bottom Nav → CSC' },
+  { key: 'F8', norm: 'f8', cat: 'FN', catLbl: 'Function', action: 'Service / Repair Jobs module', touch: 'More → Service' },
+  { key: 'F9', norm: 'f9', cat: 'FN', catLbl: 'Function', action: 'Built-in Pop-up Calculator', touch: 'Utilities → Pop-up Calculator' },
+  { key: 'F10', norm: 'f10', cat: 'FN', catLbl: 'Function', action: 'Sale tab: Save Bill | Baaki tab: Day-Close Tally', touch: 'Sale → Save Bill button / More → Kharcha → Day-Close' },
+  { key: 'Shift+F11', norm: 'shift+f11', cat: 'FN', catLbl: 'Function', action: 'Admin / Shopkeeper Control Panel', touch: 'Topbar → 🏪 Shop Panel / Dev Admin' },
+  { key: 'F12', norm: 'f12', cat: 'FN', catLbl: 'Function', action: 'Quick Go-To Command Palette (type & jump)', touch: 'Utilities → Quick Go-To / Bottom strip F12' },
+  { key: 'Shift+F12', norm: 'shift+f12', cat: 'LIC', catLbl: 'License', action: 'Product Details / License / Key window', touch: 'Topbar License Pill / Shop Panel → License & Plan' },
+
+  { key: 'Alt+N', norm: 'alt+n', cat: 'ALT', catLbl: 'Alt Key', action: 'New Sale Bill screen open & search focus', touch: 'Bottom Nav → Sale' },
+  { key: 'Alt+P', norm: 'alt+p', cat: 'ALT', catLbl: 'Alt Key', action: 'Purchase / Stock IN entry', touch: 'More → Stock IN' },
+  { key: 'Alt+I', norm: 'alt+i', cat: 'ALT', catLbl: 'Alt Key', action: 'Inventory / Stock List', touch: 'More → Stock List' },
+  { key: 'Alt+M', norm: 'alt+m', cat: 'ALT', catLbl: 'Alt Key', action: 'Modify / View Old Sale Bills', touch: 'More → History' },
+  { key: 'Alt+L', norm: 'alt+l', cat: 'ALT', catLbl: 'Alt Key', action: 'Customer Ledger (Udhaar / Jama)', touch: 'More → Udhaar' },
+  { key: 'Alt+S', norm: 'alt+s', cat: 'ALT', catLbl: 'Alt Key', action: 'Universal Multi-Finder (IMEI / Bill / CSC / Job)', touch: 'More → Finder' },
+  { key: 'Alt+C', norm: 'alt+c', cat: 'ALT', catLbl: 'Alt Key', action: 'CSC / Online Form Works', touch: 'Topbar → CSC' },
+  { key: 'Alt+R', norm: 'alt+r', cat: 'ALT', catLbl: 'Alt Key', action: 'Held / Draft Bills wapas kholein (Recall)', touch: 'Sale tab → Held Bills button' },
+  { key: 'Alt+Shift+R', norm: 'alt+shift+r', cat: 'ALT', catLbl: 'Alt Key', action: 'Current Sale Bill Hold (Draft me rakhein)', touch: 'Sale tab → Hold Bill button' },
+  { key: 'Alt+Q', norm: 'alt+q', cat: 'ALT', catLbl: 'Alt Key', action: 'Saved Quotations / Estimates dekhein', touch: 'Transactions → Quotations' },
+  { key: 'Alt+G', norm: 'alt+g', cat: 'ALT', catLbl: 'Alt Key', action: 'GST Suite (GSTR-1 / 3B / HSN — Mgr only)', touch: 'Reports/GST → GST Suite' },
+  { key: 'Alt+E', norm: 'alt+e', cat: 'ALT', catLbl: 'Alt Key', action: 'Daily Kharcha (Expenses)', touch: 'More → Kharcha' },
+  { key: 'Alt+A', norm: 'alt+a', cat: 'ALT', catLbl: 'Alt Key', action: 'Attendance & Live GPS Selfie Punch', touch: 'Topbar / Bottom Nav → Punch' },
+  { key: 'Alt+B', norm: 'alt+b', cat: 'ALT', catLbl: 'Alt Key', action: 'Barcode / QR Label Stickers', touch: 'More → Labels' },
+  { key: 'Alt+D', norm: 'alt+d', cat: 'ALT', catLbl: 'Alt Key', action: 'Dashboard / Home screen', touch: 'Bottom Nav → Home' },
+  { key: 'Alt+K', norm: 'alt+k', cat: 'LIC', catLbl: 'License', action: 'Software License / Free Trial / 20-char Key window (Mgr only)', touch: 'Topbar License Pill / More → 🔑 License' },
+  { key: 'Alt+T', norm: 'alt+t', cat: 'LIC', catLbl: 'App', action: 'Theme badlein: Marg ERP ↔ Tally ERP ↔ Modern UI', touch: 'Topbar → Marg / Tally / Modern button' },
+  { key: 'Alt+X', norm: 'alt+x', cat: 'LIC', catLbl: 'App', action: 'Logout karein', touch: 'Topbar → Logout' },
+
+  { key: 'Ctrl+S', norm: 'ctrl+s', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Sale Bill Save & Print/PDF', touch: 'Sale → Save Bill & Print/PDF' },
+  { key: 'Ctrl+Enter', norm: 'ctrl+enter', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Sale Bill Save & Print/PDF (2nd option)', touch: 'Sale → Save Bill button' },
+  { key: 'Ctrl+F', norm: 'ctrl+f', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Active screen ke Search box par cursor', touch: 'Search input tap karein' },
+  { key: 'Ctrl+H', norm: 'ctrl+h', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Current Sale Bill Hold (Draft)', touch: 'Sale → Hold button' },
+  { key: 'Ctrl+D', norm: 'ctrl+d', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Preview Quotation / Estimate', touch: 'Sale → Quotation button' },
+  { key: 'Ctrl+P', norm: 'ctrl+p', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Receipt Modal ya Stock List Print', touch: 'Modal → Print button' },
+  { key: 'Ctrl+Shift+P', norm: 'ctrl+shift+p', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Last Sale Bill turant Reprint karein', touch: 'History → Last Bill → Print' },
+  { key: 'Ctrl+W', norm: 'ctrl+w', cat: 'CTRL', catLbl: 'Ctrl Key', action: 'Sale Save (Installed Desktop PWA window me best; normal tab me F10/Ctrl+S use karein)', touch: 'Sale → Save Bill button' },
+
+  { key: '↑ / ↓', norm: 'arrow', cat: 'GRID', catLbl: 'Grid', action: 'Search list aur Cart rows me upar-neeche jayein', touch: 'List scroll / row tap' },
+  { key: 'Enter', norm: 'enter', cat: 'GRID', catLbl: 'Grid', action: 'Item bill me add / Qty → Rate → Free → Dis% jump', touch: 'Item tap / next box tap' },
+  { key: 'Insert', norm: 'insert', cat: 'GRID', catLbl: 'Grid', action: 'Sidha Barcode scan box par cursor', touch: 'Barcode box / camera icon tap' },
+  { key: 'End', norm: 'end', cat: 'GRID', catLbl: 'Grid', action: 'Sidha Payment Mode box par jump', touch: 'Payment dropdown scroll/tap' },
+  { key: 'Shift+Delete', norm: 'shift+delete', cat: 'GRID', catLbl: 'Grid', action: 'Selected Cart item row delete karein', touch: 'Row ke ✕ / Delete button tap' },
+  { key: 'Escape', norm: 'escape', cat: 'GRID', catLbl: 'Grid', action: 'Open Menu / Dropdown band ya Home jayein', touch: '✕ Close / Back / Home tap' }
+];
+
+let CUR_CAT = 'ALL';
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]); }
+function setCat(c) {
+  CUR_CAT = c;
+  document.querySelectorAll('#scChips .chip').forEach(b => b.classList.toggle('active', b.getAttribute('data-c') === c));
+  renderShortcuts();
+}
+function renderShortcuts() {
+  const q = (document.getElementById('scSearch').value || '').toLowerCase();
+  const list = SHORTCUTS.filter(s => (CUR_CAT === 'ALL' || s.cat === CUR_CAT) && (!q || (s.key + ' ' + s.action + ' ' + s.touch + ' ' + s.catLbl).toLowerCase().includes(q)));
+  document.getElementById('scBody').innerHTML = !list.length
+    ? '<tr><td colspan="4" style="text-align:center;color:#64748b;padding:12px;">Koi matching shortcut nahi mila.</td></tr>'
+    : list.map(s => '<tr><td><kbd>' + esc(s.key) + '</kbd></td><td><span class="cat-tag">' + esc(s.catLbl) + '</span></td><td>' + esc(s.action) + '</td><td>' + esc(s.touch) + '</td></tr>').join('');
+}
+
+document.addEventListener('keydown', function (e) {
+  if (e.target && e.target.id === 'scSearch' && !e.altKey && !e.ctrlKey && !/^F\d+$/.test(e.key) && e.key !== 'Escape') return;
+  const parts = [];
+  if (e.ctrlKey) parts.push('ctrl');
+  if (e.altKey) parts.push('alt');
+  if (e.shiftKey) parts.push('shift');
+  const kLow = e.key.toLowerCase();
+  if (['control','alt','shift','meta'].indexOf(kLow) < 0) parts.push(kLow);
+  const combo = parts.join('+');
+  const disp = parts.map(p => p.charAt(0).toUpperCase() + p.slice(1)).join('+') || e.key;
+  document.getElementById('testerKey').textContent = disp;
+  const hit = SHORTCUTS.find(s => s.norm === combo || ((combo === 'arrowup' || combo === 'arrowdown') && s.norm === 'arrow'));
+  if (hit) {
+    if (/^f\d+$/i.test(e.key) || e.altKey || (e.ctrlKey && ['s','f','h','d','p'].indexOf(kLow) >= 0)) e.preventDefault();
+    document.getElementById('testerDesc').innerHTML = '<strong style="color:#4ade80;">✅ Matched:</strong> ' + esc(hit.action) + ' <span style="color:#94a3b8;">(Touch: ' + esc(hit.touch) + ')</span>';
+  } else {
+    document.getElementById('testerDesc').textContent = 'Is key combination par ShopManager ka koi special shortcut assign nahi hai.';
+  }
+});
+
+renderShortcuts();
+</script>
+</body>
+</html>

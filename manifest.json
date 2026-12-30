@@ -1,0 +1,64 @@
+{
+  "name": "ShopManager by Apnasuhil v8.3.1 (Android / Desktop ERP)",
+  "short_name": "ShopManager",
+  "description": "Fast Android, Tablet & Desktop ERP — Mandatory License / Trial Gate, Product Details Card, Unlimited Free Staff Logins, Simple 20-char Key, Marg/Tally Shortcuts & Tutorials.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#cfe5df",
+  "theme_color": "#004e5e",
+  "icons": [
+    {
+      "src": "./logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "Open ShopManager ERP",
+      "short_name": "Shop ERP",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "./logo-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Shortcuts & Tutorials",
+      "short_name": "Shortcuts",
+      "url": "./Shortcuts-Guide-MargERP.html",
+      "icons": [
+        {
+          "src": "./logo-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
